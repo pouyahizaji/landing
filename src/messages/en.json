@@ -1,0 +1,54 @@
+{
+  "Header": {
+    "brand": "Brand Name",
+    "aboutUs": "About Us",
+    "home": "Home",
+    "changeLang": "FA"
+  },
+  "Hero": {
+    "title1": "Keep Your",
+    "title2": "Pet Safe,",
+    "title3": "Always",
+    "subtitle1": "Together, we can",
+    "subtitle2": "make a difference.",
+    "joinUs": "Join Us"
+  },
+  "Features": {
+    "title": "Our Smart features",
+    "items": [
+      {
+        "title": "Instant Pet Finder",
+        "description": "Track your pet’s location in real time, anywhere."
+      },
+      {
+        "title": "Smart Health",
+        "description": "Monitor your pet’s wellness & behavior with integrated AI."
+      },
+      {
+        "title": "Geofencing",
+        "description": "Stay informed if your pet leaves home."
+      },
+      {
+        "title": "AI vet records",
+        "description": "One place for all your dogs important info."
+      },
+      {
+        "title": "Smart Dashboard",
+        "description": "Everything that matters, right at your fingertips."
+      },
+      {
+        "title": "DogSense",
+        "description": "Stay connected to your dog’s world—without missing a moment."
+      }
+    ]
+  },
+  "MissingPets": {
+    "line1": "215,000 Pets Went Missing Last Year in Iran",
+    "line2": "It Happens to 1 in 7 Pet Owners",
+    "line3": "Every Year"
+  },
+  "Footer": {
+    "emailAddress": "Email Address:",
+    "email": "info@the address .com"
+  }
+}
